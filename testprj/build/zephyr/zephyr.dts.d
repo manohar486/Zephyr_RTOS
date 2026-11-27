@@ -1,0 +1,37 @@
+empty_file.o: \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/misc/empty_file.c \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/boards/st/stm32f4_disco/stm32f4_disco.dts \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/arm/st/f4/stm32f407Xg.dtsi \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/arm/st/f4/stm32f407.dtsi \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/arm/st/f4/stm32f405.dtsi \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/arm/st/f4/stm32f401.dtsi \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/arm/st/f4/stm32f4.dtsi \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/arm/armv7-m.dtsi \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/common/skeleton.dtsi \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/adc/adc.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/dt-util.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/sys/util_macro.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/sys/util_internal.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/sys/util_loops.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/sys/util_listify.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/sys/util_internal_is_eq.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/sys/util_internal_util_inc.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/sys/util_internal_util_dec.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/sys/util_internal_util_x2.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/clock/stm32f4_clock.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/clock/stm32_common_clocks.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/i2c/i2c.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/gpio/gpio.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/pwm/pwm.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/pwm/stm32_pwm.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/dma/stm32_dma.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/reset/stm32f2_4_7_reset.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/reset/stm32-common.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/sensor/qdec_stm32.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/power/stm32_pwr.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/common/freq.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/common/mem.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/stm32/dts/st/f4/stm32f407v(e-g)tx-pinctrl.dtsi \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/pinctrl/stm32-pinctrl.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/pinctrl/stm32-pinctrl-common.h \
+ /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr/dt-bindings/input/input-event-codes.h
