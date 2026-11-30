@@ -1,0 +1,5 @@
+west:
+  command: /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/.venv/bin/west build
+    -p always -b qemu_x86
+  topdir: /home/mirafra/Downloads/Zephyr_RTOS/zephyrproject
+  version: 1.5.0

@@ -1,0 +1,65 @@
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           Intel 80386
+  Version:                           0x1
+  Entry point address:               0x100000
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          635748 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         3
+  Size of section headers:           40 (bytes)
+  Number of section headers:         25
+  Section header string table index: 24
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] text              PROGBITS        00100000 0000a0 007000 00  AX  0   0  4
+  [ 2] initlevel         PROGBITS        00107000 0070a0 000040 00   A  0   0  4
+  [ 3] device_area       PROGBITS        00107040 0070e0 000070 00   A  0   0  4
+  [ 4] uart_driver_[...] PROGBITS        001070b0 007150 000014 00   A  0   0  4
+  [ 5] tbss              NOBITS          001070c4 007164 000004 00 WAT  0   0  4
+  [ 6] rodata            PROGBITS        001070e0 007180 0022d0 00   A  0   0 32
+  [ 7] datas             PROGBITS        001093c0 009460 001200 00  WA  0   0 32
+  [ 8] device_states     PROGBITS        0010a5c0 00a660 000008 00  WA  0   0  1
+  [ 9] k_sem_area        PROGBITS        0010a5c8 00a668 000018 00  WA  0   0  4
+  [10] pagetables        PROGBITS        0010a5e0 00a680 005a40 00   A  0   0  1
+  [11] bss               NOBITS          00110020 0100c0 0093f0 00  WA  0   0 32
+  [12] noinit            NOBITS          00119410 0100c0 005540 00  WA  0   0  8
+  [13] .comment          PROGBITS        00000000 0100c0 00001f 01  MS  0   0  1
+  [14] .debug_aranges    PROGBITS        00000000 0100e0 001018 00      0   0  8
+  [15] .debug_info       PROGBITS        00000000 0110f8 031ae4 00      0   0  1
+  [16] .debug_abbrev     PROGBITS        00000000 042bdc 009126 00      0   0  1
+  [17] .debug_line       PROGBITS        00000000 04bd02 01d40e 00      0   0  1
+  [18] .debug_frame      PROGBITS        00000000 069110 003464 00      0   0  4
+  [19] .debug_str        PROGBITS        00000000 06c574 0066d9 01  MS  0   0  1
+  [20] .debug_loc        PROGBITS        00000000 072c4d 01a22e 00      0   0  1
+  [21] .debug_ranges     PROGBITS        00000000 08ce80 004430 00      0   0  8
+  [22] .symtab           SYMTAB          00000000 0912b0 004220 10     23 217  4
+  [23] .strtab           STRTAB          00000000 0954d0 005d9d 00      0   0  1
+  [24] .shstrtab         STRTAB          00000000 09b26d 0000f7 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), p (processor specific)
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  LOAD           0x0000a0 0x00100000 0x00100000 0x10020 0x1e950 RWE 0x20
+  TLS            0x007164 0x001070c4 0x001070c4 0x00000 0x00004 R   0x4
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x10
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     text initlevel device_area uart_driver_api_area rodata datas device_states k_sem_area pagetables bss noinit 
+   01     tbss 
+   02     

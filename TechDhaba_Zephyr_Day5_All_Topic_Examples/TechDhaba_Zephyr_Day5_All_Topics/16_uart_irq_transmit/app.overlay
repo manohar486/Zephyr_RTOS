@@ -1,0 +1,6 @@
+/ {
+    aliases {
+        uartlab = &uart0;
+    };
+
+};

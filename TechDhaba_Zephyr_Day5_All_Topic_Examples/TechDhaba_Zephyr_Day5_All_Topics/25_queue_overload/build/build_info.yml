@@ -1,0 +1,58 @@
+cmake:
+  application:
+    configuration-dir: '/home/mirafra/Downloads/Zephyr_RTOS/TechDhaba_Zephyr_Day5_All_Topic_Examples/TechDhaba_Zephyr_Day5_All_Topics/25_queue_overload'
+    source-dir: '/home/mirafra/Downloads/Zephyr_RTOS/TechDhaba_Zephyr_Day5_All_Topic_Examples/TechDhaba_Zephyr_Day5_All_Topics/25_queue_overload'
+  board:
+    name: 'qemu_x86'
+    path:
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/boards/qemu/x86'
+    qualifiers: 'atom'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/bindings'
+    files:
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/boards/qemu/x86/qemu_x86.dts'
+    include-dirs:
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/ambiq/dts'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/atmel/include'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/bouffalolab/include'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/bouffalolab/include/zephyr'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/gigadevice/include'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/microchip/include'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/microchip/dts'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/nuvoton/dts'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/nxp/dts'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/stm32/dts'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/modules/hal/ti/dts'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/include/zephyr'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/common'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/vendor'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/rx'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/x86'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/xtensa'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/sparc'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/riscv'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/posix'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/arm64'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/arm'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts/arc'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/dts'
+  kconfig:
+    files:
+     - '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr/boards/qemu/x86/qemu_x86_defconfig'
+     - '/home/mirafra/Downloads/Zephyr_RTOS/TechDhaba_Zephyr_Day5_All_Topic_Examples/TechDhaba_Zephyr_Day5_All_Topics/25_queue_overload/prj.conf'
+    user-files:
+     - '/home/mirafra/Downloads/Zephyr_RTOS/TechDhaba_Zephyr_Day5_All_Topic_Examples/TechDhaba_Zephyr_Day5_All_Topics/25_queue_overload/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/mirafra/zephyr-sdk-1.0.1'
+  zephyr:
+    version: '4.4.0'
+    zephyr-base: '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject/.venv/bin/west build -p always -b qemu_x86'
+  topdir: '/home/mirafra/Downloads/Zephyr_RTOS/zephyrproject'
+  version: '1.5.0'
