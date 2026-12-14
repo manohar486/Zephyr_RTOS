@@ -1,0 +1,26 @@
+# Zephyr build files
+build/
+_build/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# Object and binary files
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store

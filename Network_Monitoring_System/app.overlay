@@ -1,0 +1,13 @@
+/*
+ * USART1 remains Zephyr's console/log UART at 115200.
+ * USART6 is owned exclusively by the application's register-level UART
+ * driver and its RX interrupt/ring buffer.
+ */
+&usart1 {
+    current-speed = <115200>;
+    status = "okay";
+};
+
+&usart6 {
+    status = "disabled";
+};
